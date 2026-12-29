@@ -1,4 +1,4 @@
 public class Jump
 {
-    public float height = 2f;
+    public float height = 3f;
 }
